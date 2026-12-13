@@ -1,0 +1,25 @@
+# Build outputs
+*.o
+*.a
+*.so
+*.out
+*.exe
+/build/
+/bin/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local scheduler output
+slurm-*.out
+slurm-*.err
+*.log
+*.err
+
+# Editor / OS files
+.DS_Store
+.vscode/
+.idea/

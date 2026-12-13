@@ -1,0 +1,1 @@
+MPI distributed-memory heat-equation solver with domain decomposition, halo exchange, communication-schedule comparisons and allocator-sensitivity experiments.
