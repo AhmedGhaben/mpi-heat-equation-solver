@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="400.0" y="32" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="600" fill="#172033">MPI halo exchange: communication-only benchmark</text>
+<line x1="86" y1="64.0" x2="774" y2="64.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="74" y="68.0" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#475569">279.8</text>
+<line x1="86" y1="148.5" x2="774" y2="148.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="74" y="152.5" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#475569">20</text>
+<line x1="86" y1="233.0" x2="774" y2="233.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="74" y="237.0" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#475569">1.43</text>
+<line x1="86" y1="317.5" x2="774" y2="317.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="74" y="321.5" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#475569">0.102</text>
+<line x1="86" y1="402.0" x2="774" y2="402.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="74" y="406.0" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#475569">0.00726</text>
+<line x1="86.0" y1="64" x2="86.0" y2="402" stroke="#f1f5f9" stroke-width="1"/>
+<text x="86.0" y="422" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#475569">1</text>
+<line x1="148.5" y1="64" x2="148.5" y2="402" stroke="#f1f5f9" stroke-width="1"/>
+<text x="148.5" y="422" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#475569">2</text>
+<line x1="211.1" y1="64" x2="211.1" y2="402" stroke="#f1f5f9" stroke-width="1"/>
+<text x="211.1" y="422" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#475569">3</text>
+<line x1="273.6" y1="64" x2="273.6" y2="402" stroke="#f1f5f9" stroke-width="1"/>
+<text x="273.6" y="422" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#475569">4</text>
+<line x1="336.2" y1="64" x2="336.2" y2="402" stroke="#f1f5f9" stroke-width="1"/>
+<text x="336.2" y="422" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#475569">5</text>
+<line x1="398.7" y1="64" x2="398.7" y2="402" stroke="#f1f5f9" stroke-width="1"/>
+<text x="398.7" y="422" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#475569">6</text>
+<line x1="461.3" y1="64" x2="461.3" y2="402" stroke="#f1f5f9" stroke-width="1"/>
+<text x="461.3" y="422" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#475569">7</text>
+<line x1="523.8" y1="64" x2="523.8" y2="402" stroke="#f1f5f9" stroke-width="1"/>
+<text x="523.8" y="422" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#475569">8</text>
+<line x1="774.0" y1="64" x2="774.0" y2="402" stroke="#f1f5f9" stroke-width="1"/>
+<text x="774.0" y="422" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#475569">12</text>
+<line x1="86" y1="402" x2="774" y2="402" stroke="#64748b" stroke-width="1.3"/>
+<line x1="86" y1="64" x2="86" y2="402" stroke="#64748b" stroke-width="1.3"/>
+<text x="430.0" y="460" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#334155">MPI processes</text>
+<text x="22" y="233.0" transform="rotate(-90 22 233.0)" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#334155">Median time per exchange (µs)</text>
+<path d="M 86.00 402.00 L 148.55 263.26 L 211.09 228.81 L 273.64 219.12 L 336.18 95.54 L 398.73 93.52 L 461.27 92.13 L 523.82 84.37 L 774.00 64.00" fill="none" stroke="#2457A7" stroke-width="2.6"/>
+<circle cx="86.00" cy="402.00" r="4" fill="#2457A7" stroke="#fff" stroke-width="1"/>
+<circle cx="148.55" cy="263.26" r="4" fill="#2457A7" stroke="#fff" stroke-width="1"/>
+<circle cx="211.09" cy="228.81" r="4" fill="#2457A7" stroke="#fff" stroke-width="1"/>
+<circle cx="273.64" cy="219.12" r="4" fill="#2457A7" stroke="#fff" stroke-width="1"/>
+<circle cx="336.18" cy="95.54" r="4" fill="#2457A7" stroke="#fff" stroke-width="1"/>
+<circle cx="398.73" cy="93.52" r="4" fill="#2457A7" stroke="#fff" stroke-width="1"/>
+<circle cx="461.27" cy="92.13" r="4" fill="#2457A7" stroke="#fff" stroke-width="1"/>
+<circle cx="523.82" cy="84.37" r="4" fill="#2457A7" stroke="#fff" stroke-width="1"/>
+<circle cx="774.00" cy="64.00" r="4" fill="#2457A7" stroke="#fff" stroke-width="1"/>
+<path d="M 86.00 400.63 L 148.55 263.23 L 211.09 236.91 L 273.64 226.23 L 336.18 95.69 L 398.73 96.11 L 461.27 95.78 L 523.82 95.83 L 774.00 92.26" fill="none" stroke="#0D9488" stroke-width="2.6"/>
+<circle cx="86.00" cy="400.63" r="4" fill="#0D9488" stroke="#fff" stroke-width="1"/>
+<circle cx="148.55" cy="263.23" r="4" fill="#0D9488" stroke="#fff" stroke-width="1"/>
+<circle cx="211.09" cy="236.91" r="4" fill="#0D9488" stroke="#fff" stroke-width="1"/>
+<circle cx="273.64" cy="226.23" r="4" fill="#0D9488" stroke="#fff" stroke-width="1"/>
+<circle cx="336.18" cy="95.69" r="4" fill="#0D9488" stroke="#fff" stroke-width="1"/>
+<circle cx="398.73" cy="96.11" r="4" fill="#0D9488" stroke="#fff" stroke-width="1"/>
+<circle cx="461.27" cy="95.78" r="4" fill="#0D9488" stroke="#fff" stroke-width="1"/>
+<circle cx="523.82" cy="95.83" r="4" fill="#0D9488" stroke="#fff" stroke-width="1"/>
+<circle cx="774.00" cy="92.26" r="4" fill="#0D9488" stroke="#fff" stroke-width="1"/>
+<line x1="240.0" y1="431" x2="262.0" y2="431" stroke="#2457A7" stroke-width="2.5"/>
+<text x="268.0" y="435" font-family="Arial,sans-serif" font-size="10.5" fill="#334155">Sequential wave (variant 2)</text>
+<line x1="430.0" y1="431" x2="452.0" y2="431" stroke="#0D9488" stroke-width="2.5"/>
+<text x="458.0" y="435" font-family="Arial,sans-serif" font-size="10.5" fill="#334155">Odd/even exchange (variant 3)</text>
+</svg>

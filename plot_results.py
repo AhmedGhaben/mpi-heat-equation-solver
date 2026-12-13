@@ -25,6 +25,7 @@ def chart(name, title, xlabel, ylabel, series, ideal=False, log=False):
     if len(ticks) <= 16: ax.set_xticks(ticks)
     if len(series) > 1 or ideal: ax.legend(fontsize=9)
     fig.savefig(G / name, dpi=180)
+    fig.savefig(G / name.replace(".png", ".svg"), format="svg")
     plt.close(fig)
 
 def grouped(df, group, x, y, labels=None):
@@ -84,7 +85,9 @@ ax.plot(val.x, val.exact, "--", label="Fourier series")
 ax.set(title="Heat equation: numerical vs analytical solution at t = 0.1",
        xlabel="Position x", ylabel="Temperature")
 ax.legend(fontsize=9)
-fig.savefig(G / "numerical_validation.png", dpi=180); plt.close(fig)
+fig.savefig(G / "numerical_validation.png", dpi=180)
+fig.savefig(G / "numerical_validation.svg", format="svg")
+plt.close(fig)
 
 # Allocator-threshold experiment, separate from the solver scaling benchmarks.
 alloc = pd.read_csv(RESULTS / "allocator/malloc_verify_11681.csv")
